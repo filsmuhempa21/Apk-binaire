@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Décimal → Binaire</title>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css"
+</head>
+  <body>
+    <body bgcolor="black"></body>
+  <h2>Convertisseur Décimal → Binaire</h2>
+  <input type="number" id="decimal" placeholder="Entrez un nombre en base 10">
+  <button onclick="convertir()">Convertir</button>
+  <p><strong>Binaire :</strong> <span id="binaire"></span></p>
+
+    <h3>votre avis: filsmuhempa21@gmail.com</h3><h4>merci</h4>
+    <h5>créé par develloppeur fils/freeze</h5>
+    
+  <script>
+    function convertir() {
+      const decimal = parseInt(document.getElementById("decimal").value);
+      if (!isNaN(decimal)) {
+        const binaire = decimal.toString(2);
+        document.getElementById("binaire").innerText = binaire;
+      } else {
+        document.getElementById("binaire").innerText = "Entrée invalide";
+      }
+    }
+  </script>
+</body>
+</html>
